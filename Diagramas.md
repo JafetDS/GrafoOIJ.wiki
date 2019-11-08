@@ -1,1 +1,1 @@
-# Welcome to the GrafoOIJ wiki!
+# Diagramas de clases
